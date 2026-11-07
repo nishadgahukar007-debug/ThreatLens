@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+env.env
+*.pem
+*.key
+
+# Local data and generated artifacts
+data/*.csv
+models/*.joblib
+models/*.pkl
+reports/*
+!data/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
